@@ -48,6 +48,18 @@ function Register() {
         {/* Form Card */}
         <div className="glass rounded-2xl p-8 animate-scale-in">
           <form onSubmit={handleSubmit} className="space-y-5">
+                {/* UserName*/}
+            <div>
+              <label className="block text-sm font-semibold text-slate-700 mb-2">
+                User Name
+              </label>
+              <input
+                type="text"
+                name="username"
+                className="input-field"
+                placeholder="Enter username"
+              />
+            </div>
             {/* Email */}
             <div>
               <label className="block text-sm font-semibold text-slate-700 mb-2">
@@ -59,7 +71,7 @@ function Register() {
                 value={formData.email}
                 onChange={handleChange}
                 required
-                placeholder="student@university.edu"
+                placeholder="studentId@charusat.edu.in"
                 className="input-field"
               />
             </div>
@@ -79,8 +91,10 @@ function Register() {
                 className="input-field"
               />
             </div>
+        
 
-            {/* Role Selection */}
+
+            {/* Role Selection
             <div>
               <label className="block text-sm font-semibold text-slate-700 mb-2">
                 I am a
@@ -109,7 +123,7 @@ function Register() {
                   Admin
                 </button>
               </div>
-            </div>
+            </div> */}
 
             {/* University
             <div>
@@ -136,10 +150,11 @@ function Register() {
               </select>
             </div> */}
 
+
             {/* Submit Button */}
             <button
               type="submit"
-              className="w-full btn-primary mt-6"
+              className="w-full btn-primary mt-6 px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 rounded-xl text-white font-medium transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/50 hover:scale-105"
             >
               Create Account
             </button>

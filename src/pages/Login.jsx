@@ -99,7 +99,7 @@ function Login() {
             {/* Submit Button */}
             <button
               type="submit"
-              className="w-full btn-primary mt-6"
+              className="w-full btn-primary mt-6 px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 rounded-xl text-white font-medium transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/50 hover:scale-105"
             >
               Sign In
             </button>
